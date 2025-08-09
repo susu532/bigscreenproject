@@ -1,0 +1,192 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "number": 1,
+      "title": "Question 1/20",
+      "text": "What is your email address?",
+      "type": "email",
+      "required": true,
+      "validation": { "maxLength": 255, "format": "email" }
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "title": "Question 2/20",
+      "text": "What do you primarily use Bigscreen for?",
+      "type": "B",
+      "required": true,
+      "validation": { "maxLength": 255 }
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "title": "Question 3/20",
+      "text": "How often do you use Bigscreen?",
+      "type": "A",
+      "required": true,
+      "options": ["Daily", "Weekly", "Monthly", "Rarely", "First time"]
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "title": "Question 4/20",
+      "text": "Rate your overall satisfaction with Bigscreen.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "title": "Question 5/20",
+      "text": "Which feature would you most like to see improved?",
+      "type": "B",
+      "required": true,
+      "validation": { "maxLength": 255 }
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "title": "Question 6/20",
+      "text": "Which device do you mainly use Bigscreen on?",
+      "type": "A",
+      "required": true,
+      "options": ["VR Headset", "PC/Desktop", "Laptop", "TV/Monitor", "Mobile/Tablet"]
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "title": "Question 7/20",
+      "text": "Which VR headset do you own or use?",
+      "type": "A",
+      "required": true,
+      "options": ["Meta Quest", "Valve Index", "HTC Vive", "PSVR", "Other/None"]
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "title": "Question 8/20",
+      "text": "What country or region are you in?",
+      "type": "B",
+      "required": true,
+      "validation": { "maxLength": 255 }
+    },
+    {
+      "id": 9,
+      "number": 9,
+      "title": "Question 9/20",
+      "text": "How likely are you to recommend Bigscreen to a friend?",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 10,
+      "number": 10,
+      "title": "Question 10/20",
+      "text": "Which audio output do you mainly use with Bigscreen?",
+      "type": "A",
+      "required": true,
+      "options": ["Headphones", "Built-in Headset", "External Speakers", "TV Speakers", "Other"]
+    },
+    {
+      "id": 11,
+      "number": 11,
+      "title": "Question 11/20",
+      "text": "Rate the video quality in Bigscreen.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 12,
+      "number": 12,
+      "title": "Question 12/20",
+      "text": "Rate the audio quality in Bigscreen.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 13,
+      "number": 13,
+      "title": "Question 13/20",
+      "text": "Rate the connection stability.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 14,
+      "number": 14,
+      "title": "Question 14/20",
+      "text": "Rate the ease of use.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 15,
+      "number": 15,
+      "title": "Question 15/20",
+      "text": "Rate the content variety.",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 16,
+      "number": 16,
+      "title": "Question 16/20",
+      "text": "What types of content do you prefer to watch in Bigscreen?",
+      "type": "A",
+      "required": true,
+      "options": ["Movies", "TV Shows", "Live Events", "Social Hangouts", "Games"]
+    },
+    {
+      "id": 17,
+      "number": 17,
+      "title": "Question 17/20",
+      "text": "What is the most frustrating issue you encountered recently?",
+      "type": "B",
+      "required": true,
+      "validation": { "maxLength": 255 }
+    },
+    {
+      "id": 18,
+      "number": 18,
+      "title": "Question 18/20",
+      "text": "Do you use Bigscreen alone or with others most of the time?",
+      "type": "A",
+      "required": true,
+      "options": ["Alone", "With friends", "Public rooms", "Both"]
+    },
+    {
+      "id": 19,
+      "number": 19,
+      "title": "Question 19/20",
+      "text": "How intuitive is the Bigscreen interface?",
+      "type": "C",
+      "required": true,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 20,
+      "number": 20,
+      "title": "Question 20/20",
+      "text": "Any additional comments you would like to share?",
+      "type": "B",
+      "required": true,
+      "validation": { "maxLength": 255 }
+    }
+  ]
+}
